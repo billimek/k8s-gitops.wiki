@@ -1,0 +1,1 @@
+Network diagram for the setup used by the k8s-gitops implementation
